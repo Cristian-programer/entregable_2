@@ -36,13 +36,18 @@ const CharactersFilter = () => {
     <div className="pagina">
       <h2>Filtrar Personajes</h2>
 
-      <input
-        className="filtro-input"
-        type="text"
-        placeholder="Especie: Human, Alien..."
-        value={searchTerm}
-        onChange={handleSearchChange}
-      />
+  <select
+  className="filtro-input"
+  value={searchTerm}
+  onChange={handleSearchChange}
+>
+  <option value="">Todas las especies</option>
+  <option value="Human">Human</option>
+  <option value="Alien">Alien</option>
+  <option value="Robot">Robot</option>
+  <option value="Animal">Animal</option>
+  <option value="Mythological Creature">Mythological Creature</option>
+</select>
 
       {characters.length === 0 ? (
         <p className="mensaje">No se encontraron personajes.</p>

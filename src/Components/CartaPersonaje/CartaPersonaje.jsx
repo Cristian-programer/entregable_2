@@ -8,7 +8,7 @@ const CartaPersonaje = ({ character }) => {
         <h3>{character.name}</h3>
         <p>
           <Status status={character.status} />
-          {character.status} | {character.species}
+          {character.status} - {character.species}
         </p>
         <p>📍 {character.location?.name || 'Desconocido'}</p>
       </div>
